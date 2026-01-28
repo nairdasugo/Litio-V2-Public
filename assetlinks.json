@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.nairdasugo.twa",
+        "sha256_cert_fingerprints": ["0E:92:B9:EC:33:76:67:34:5A:15:F0:AA:DB:3D:B1:57:3F:7C:47:D9:59:4A:58:B3:B6:17:3A:EE:D7:38:36:05"]
+      }
+    }]
