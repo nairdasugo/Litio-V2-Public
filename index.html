@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Litio V2</title>
+    
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <link rel="apple-touch-icon" href="https://cdn-icons-png.flaticon.com/512/3389/3389081.png">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --sat: env(safe-area-inset-top);
+            --sab: env(safe-area-inset-bottom);
+            --spring: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            --fluid-ease: cubic-bezier(0.16, 1, 0.3, 1);
+            
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-high: #0f172a;
+            --text-mid: #475569;
+            --border-color: rgba(0, 0, 0, 0.08);
+            --accent-color: #2563eb;
+            --nav-bg: rgba(255, 255, 255, 0.8);
+        }
+        
+        [data-theme="dark"] {
+            --bg-color: #000000;
+            --card-bg: #0a0a0a;
+            --text-high: #ffffff;
+            --text-mid: #94a3b8;
+            --border-color: rgba(255, 255, 255, 0.1);
+            --accent-color: #3b82f6;
+            --nav-bg: rgba(18, 18, 18, 0.7);
+        }
+
+        [data-theme="sepia"] {
+            --bg-color: #f4ead5;
+            --card-bg: #fdf6e3;
+            --text-high: #433422;
+            --text-mid: #5f4b32;
+            --border-color: rgba(67, 52, 34, 0.15);
+            --accent-color: #8b5e3c;
+            --nav-bg: rgba(253, 246, 227, 0.85);
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-high);
+            transition: background-color 0.4s var(--fluid-ease), color 0.4s var(--fluid-ease);
+            -webkit-font-smoothing: antialiased;
+            overscroll-behavior-y: none;
+            overflow-x: hidden;
+            user-select: none;
+        }
+
+        .minimal-card {
+            border: 2px solid var(--border-color);
+            background: var(--card-bg);
+            box-shadow: 0 4px 12px -2px rgba(0,0,0,0.05);
+            transition: border-color 0.3s var(--fluid-ease);
+        }
+
+        /* Reactivación del backdrop-filter para un efecto de cristal moderno */
+        .glass-dock {
+            background: var(--nav-bg);
+            backdrop-filter: blur(32px) saturate(210%);
+            -webkit-backdrop-filter: blur(32px) saturate(210%);
+            border: 1px solid var(--border-color);
+            box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.15);
+        }
+
+        .serif { font-family: 'Playfair Display', serif; }
+        ::-webkit-scrollbar { width: 0px; }
+        
+        .nav-slider {
+            position: absolute;
+            height: calc(100% - 14px);
+            top: 7px;
+            z-index: 0;
+            background: var(--accent-color);
+            border-radius: 9999px;
+            box-shadow: 0 8px 20px -5px rgba(37, 99, 235, 0.4);
+            /* Removed transition: all here, framer-motion will handle it */
+        }
+
+        .icon-bounce { animation: bounceIcon 0.6s var(--spring); }
+        @keyframes bounceIcon {
+            0% { transform: scale(0.6) rotate(-10deg); }
+            50% { transform: scale(1.15) rotate(5deg); }
+            100% { transform: scale(1) rotate(0); }
+        }
+
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        
+        .folder-glow {
+            box-shadow: 0 0 40px var(--accent-color);
+            border-color: var(--accent-color) !important;
+            transform: scale(1.08);
+        }
+    </style>
+    <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@19.0.0",
+    "react-dom": "https://esm.sh/react-dom@19.0.0",
+    "react-dom/client": "https://esm.sh/react-dom@19.0.0/client",
+    "framer-motion": "https://esm.sh/framer-motion@11.11.11?external=react,react-dom",
+    "@google/genai": "https://esm.sh/@google/genai@1.0.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+    <script type="module" src="index.tsx"></script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

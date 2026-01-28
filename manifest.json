@@ -1,0 +1,26 @@
+{
+  "id": "com.litio.v2.app",
+  "short_name": "Litio V2",
+  "name": "Litio V2: Biblioteca IA",
+  "description": "Una biblioteca infinita de libros gratuitos generados íntegramente por Inteligencia Artificial.",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3389/3389081.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3389/3389081.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
+  "orientation": "portrait",
+  "scope": "/"
+}
